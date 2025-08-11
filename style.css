@@ -1,0 +1,116 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: linear-gradient(135deg, #0ea5e9, #025f8e);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+.prifile-img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50% ;
+    border: #333 3px dotted;
+    object-fit:fill;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin-bottom: 1rem;
+}
+.about{
+    padding-bottom: 1rem;
+}
+.about,.skills{
+    padding: 1.5rem;
+     border-radius: 10px;
+ 
+}
+.skills ul{
+    list-style: none;
+    padding: 0;
+}
+.skills li{
+    background: #f1f1f1;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+
+}
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+.social-links{
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.social-btn{
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: background 0.3s ease, transform 0.2s ease;
+    
+}
+/* GitHub style */
+.social-btn.github {
+  background: #333;
+}
+.social-btn.github:hover {
+  background: #555;
+  transform: translateY(-2px);
+}
+
+/* LinkedIn style */
+.social-btn.linkedin {
+  background: #0077b5;
+ 
+}
+.social-btn.linkedin:hover {
+  background: #005983;
+  transform: translateY(-2px);
+}
+@media (min-width:768px){
+    body{
+        max-width: 800px;
+        margin: auto;
+    }
+    main {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1100px;
+    margin: auto;
+  }
+  .about, .skills {
+    flex: 1;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 12px rgba(0,0,0,0.08);
+  }
+}
+
+/* Medium screens (tablets) */
+@media (min-width: 600px) {
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+}
+/* Large screens (desktop) */
+@media (min-width: 1024px) {
+  .profile-img {
+    width: 140px;
+    height: 140px;
+  }
+  header {
+    padding: 3rem 1rem;
+  }
+}
